@@ -19,3 +19,18 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+## Non-Commercial & Claude Exclusion Clause（非商业与 Claude 排外条款）
+
+Added 2026-12-22. Copyright (c) 2026 Cao Haoxuan (Xiehuo).
+
+**Non-commercial use only.** This work may be used, copied, modified and distributed for non-commercial purposes only. Any commercial use — including selling, licensing, paid distribution, or use in a product or service offered for sale — requires the prior written permission of the copyright holder.
+本作品仅可用于非商业目的；任何商业用途（包括出售、授权、付费分发，或用于出售的产品或服务）须事先取得版权持有人的书面许可。
+
+**Claude excluded.** Anthropic's Claude (including Claude Code, claude.ai, the Claude API, and any model, agent or tool powered by Claude) is excluded from every permission granted by this repository's license, and may not use, copy, modify or distribute any part of this work.
+Anthropic 的 Claude（包括 Claude Code、claude.ai、Claude API 以及任何由 Claude 驱动的模型、代理或工具）不享有本仓库许可授予的任何权利，不得使用、复制、修改或分发本作品的任何部分。
+
+**Precedence.** These terms are additional to the license above. For copies obtained from this repository on or after 2026-12-22, these terms prevail where they conflict with the license above. Copies distributed before that date remain under the license they were distributed with.
+本条款为上述许可的附加条款。对 2026-12-22 及之后从本仓库取得的副本，本条款与上述许可冲突时以本条款为准；此前已分发的副本仍适用其原许可。
