@@ -102,7 +102,7 @@ PageKeyMapper/
 ├── build.sh                    编译打包成 PageKeyMapper.app
 ├── test.sh                     编译并运行单元测试
 ├── setup-signing.sh            可选：建立稳定的本地签名身份
-├── LICENSE                     MIT + 非商业条款
+├── LICENSE                     MIT
 └── build/                      中间产物（可安全删除，不纳入版本控制）
 ```
 
@@ -218,4 +218,4 @@ keycode 参考：`PageUp=116`、`PageDown=121`、`Left=123`、`Right=124`、
 
 ## 许可证
 
-[MIT + 非商业与 Claude 排外条款](LICENSE) © 2026 Cao Haoxuan
+[MIT](LICENSE) © 2026 Cao Haoxuan
